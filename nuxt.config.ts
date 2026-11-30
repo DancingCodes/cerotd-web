@@ -1,4 +1,4 @@
-const adminApiOrigin = 'https://cerotdadmin.dancingcodes.cn'
+const adminApiOrigin = 'https://cerotdadmin.cerotd.com'
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-09-23',
@@ -9,7 +9,7 @@ export default defineNuxtConfig({
   icon: { localApiEndpoint: '/_icons', fallbackToApi: false },
   runtimeConfig: {
     adminApiOrigin,
-    public: { adminApiOrigin, siteUrl: 'https://cerotd.dancingcodes.cn' }
+    public: { adminApiOrigin, siteUrl: 'https://cerotdweb.cerotd.com' }
   },
   routeRules: {
     '/api/**': {
