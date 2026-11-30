@@ -22,7 +22,7 @@
             </li>
             <li>
               <p class="mb-1.5 text-[13px] font-semibold tracking-[.04em] text-[#9aa3af] uppercase">{{ $t('contact.info.whatsappLabel') }}</p>
-              <a class="text-base leading-[1.6] text-white no-underline transition-colors hover:text-[#5fd0dc]" href="https://wa.me/8615263792384" target="_blank" rel="noopener noreferrer">
+              <a class="text-base leading-[1.6] text-white no-underline transition-colors hover:text-[#5fd0dc]" href="https://wa.me/8613953717716" target="_blank" rel="noopener noreferrer">
                 {{ $t('contact.info.whatsappValue') }}
               </a>
             </li>

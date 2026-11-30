@@ -15,7 +15,7 @@
               href="https://www.instagram.com/hanxiansheng889/reels/" target="_blank"
               rel="noopener noreferrer">Instagram</a>
             <a class="rounded-full bg-white/6 px-3 py-2 text-[13px] text-white/72 transition-colors hover:bg-white/12 hover:text-white"
-              href="https://wa.me/8615263792384" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              href="https://wa.me/8613953717716" target="_blank" rel="noopener noreferrer">WhatsApp</a>
             <a class="rounded-full bg-white/6 px-3 py-2 text-[13px] text-white/72 transition-colors hover:bg-white/12 hover:text-white"
               href="https://t.me/cerotdshand" target="_blank" rel="noopener noreferrer">Telegram</a>
           </div>
