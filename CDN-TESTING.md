@@ -4,7 +4,8 @@
 
 ## 当前架构
 
-- 正式站点：`https://cerotd.dancingcodes.cn/`，经腾讯云 CDN 回源到 `1.15.86.112` 上的 Nginx，再代理至 Docker 容器 `cerotd-web:8080`。
+- 当前正式站点：`https://cerotdweb.cerotd.com/`，经腾讯云 CDN 回源到 `1.15.86.112` 上的 Nginx，再代理至 Docker 容器 `cerotd-web:8080`。
+- 下方已有性能样本采集于旧门户域名 `cerotd.dancingcodes.cn` 时期；更换域名后应重新采样，不能视为新域名的当前表现。
 - Cloudflare 测试站点：`https://dcodes.top/`，同样指向 `1.15.86.112`；Nginx 增加了 `dcodes.top` 虚拟主机并代理至 `cerotd-web:8080`。
 - Cloudflare SSL/TLS 当前使用“完全”模式。源站当前复用 `dancingcodes.cn` 证书，暂未配置 `dcodes.top` 的 Cloudflare Origin Certificate；不要在未更换源站证书前切换“完整（严格）”。
 - Cloudflare HTML 缓存规则尚未配置。最近一次首页测试返回 `CF-Cache-Status: DYNAMIC`，说明 Cloudflare 当时只是代理，没有缓存该 HTML。
