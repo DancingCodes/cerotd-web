@@ -9,7 +9,7 @@ export default defineNuxtConfig({
   icon: { localApiEndpoint: '/_icons', fallbackToApi: false },
   runtimeConfig: {
     adminApiOrigin,
-    public: { adminApiOrigin, siteUrl: 'https://cerotdweb.cerotd.com' }
+    public: { adminApiOrigin, siteUrl: 'https://www.cerotd.com' }
   },
   routeRules: {
     '/api/**': {
