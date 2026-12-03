@@ -48,25 +48,6 @@
       "ctaPrimary": "View Products",
       "ctaSecondary": "Request a Quote"
     },
-    "services": {
-      "title": "HOW WE SUPPORT BUYERS",
-      "subtitle": "Key points here — full process on the Services page.",
-      "items": {
-        "item1": {
-          "name": "Application selection",
-          "desc": "Match products to equipment and duty conditions."
-        },
-        "item2": {
-          "name": "Production & delivery",
-          "desc": "Factory scheduling, QC release and reliable supply."
-        },
-        "item3": {
-          "name": "Training & logistics",
-          "desc": "Usage guidance and coordinated delivery."
-        }
-      },
-      "link": "See service process"
-    },
     "advantages": {
       "title": "WHY CHOOSE CEROTD",
       "subtitle": "Factory-direct supply, batch consistency and verifiable quality systems.",
