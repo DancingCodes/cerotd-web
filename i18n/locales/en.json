@@ -11,7 +11,6 @@
     "mediaBlank": "Image",
     "news": "News",
     "showMore": "Show more",
-    "loadingMore": "Loading...",
     "prev": "Previous",
     "next": "Next",
     "openMenu": "Open menu",
@@ -125,8 +124,6 @@
       "title": "SEE THE PLANT BEHIND THE PRODUCTS",
       "subtitle": "Facility, production and lab visuals for buyers evaluating supply capability.",
       "cta": "View company profile",
-      "close": "Close",
-      "open": "Open image",
       "tabs": {
         "plant": "Plant",
         "production": "Production",
@@ -215,27 +212,6 @@
         }
       }
     },
-    "milestones": {
-      "title": "COMPANY FOCUS",
-      "items": {
-        "item1": {
-          "year": "Industry focus",
-          "text": "Serving automotive, industrial and construction-machinery customers."
-        },
-        "item2": {
-          "year": "Manufacturing upgrade",
-          "text": "Strengthening blending, filling, storage and testing loops."
-        },
-        "item3": {
-          "year": "Network growth",
-          "text": "Distributor coverage across major regional markets in China."
-        },
-        "item4": {
-          "year": "Deeper partnerships",
-          "text": "Long-term supply relationships with feedstock and channel partners."
-        }
-      }
-    },
     "stats": {
       "title": "PLANT KEY FIGURES",
       "item1": {
@@ -288,8 +264,7 @@
     "certificates": {
       "title": "CERTIFICATES & QUALIFICATIONS",
       "subtitle": "Official certificates that support our quality, safety, and management systems.",
-      "alt": "Company certificate {n}",
-      "close": "Close certificate preview"
+      "alt": "Company certificate {n}"
     }
   },
   "products": {
@@ -509,8 +484,6 @@
       "addressValue": "150 meters south of the intersection of Chenguang Road and Lantian Road, New Material Industrial Park, Yunhe Economic Development Zone, Rencheng District, Jining City, Shandong Province.",
       "phoneLabel": "Phone",
       "phoneValue": "400-661-0116",
-      "hoursLabel": "Hours",
-      "hoursValue": "Mon - Fri 09:00 - 18:00",
       "whatsappLabel": "WhatsApp",
       "whatsappValue": "+86 139 5371 7716",
       "telegramLabel": "Telegram",
@@ -542,13 +515,10 @@
       "invalidEmail": "Please enter a valid email address."
     },
     "social": {
-      "title": "SOCIAL & MESSAGING",
       "wechatTip": "Scan or search the WeChat ID to connect"
     }
   },
   "seo": {
-    "siteName": "Cerotd",
-    "titleTemplate": "%s | Cerotd",
     "home": {
       "title": "Cerotd | Industrial Lubricant & Grease Manufacturer",
       "description": "Factory-direct industrial oils, automotive lubricants, greases and coolants for distributors and industrial buyers."
@@ -590,7 +560,6 @@
     "empty": "No published articles yet.",
     "backToList": "Back to news",
     "previewImage": "Preview image {n}",
-    "imageAlt": "Article image {n}",
-    "detailCta": "Talk with our team"
+    "imageAlt": "Article image {n}"
   }
 }

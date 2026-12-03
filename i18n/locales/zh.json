@@ -11,7 +11,6 @@
     "mediaBlank": "图片",
     "news": "新闻",
     "showMore": "加载更多",
-    "loadingMore": "加载中...",
     "prev": "上一张",
     "next": "下一张",
     "openMenu": "打开菜单",
@@ -47,25 +46,6 @@
       "subtitle": "面向经销商与车队采购的车用、工业与工程机械润滑方案，支持批量供货、批次稳定与 OEM。",
       "ctaPrimary": "查看产品",
       "ctaSecondary": "获取报价"
-    },
-    "services": {
-      "title": "合作支持",
-      "subtitle": "首页只看要点，完整流程在服务页。",
-      "items": {
-        "item1": {
-          "name": "工况选型",
-          "desc": "按设备与工况给出产品匹配建议。"
-        },
-        "item2": {
-          "name": "生产交付",
-          "desc": "工厂排产、质检放行后稳定供货。"
-        },
-        "item3": {
-          "name": "培训物流",
-          "desc": "使用培训与物流协同，帮助落地。"
-        }
-      },
-      "link": "查看服务流程"
     },
     "advantages": {
       "title": "为什么选择我们",
@@ -144,8 +124,6 @@
       "title": "工厂实拍，看得见的供货能力",
       "subtitle": "厂区、生产线与化验室画面，方便海外买家评估工厂实力。",
       "cta": "查看公司介绍",
-      "close": "关闭",
-      "open": "打开图片",
       "tabs": {
         "plant": "厂区",
         "production": "生产",
@@ -234,27 +212,6 @@
         }
       }
     },
-    "milestones": {
-      "title": "公司发展",
-      "items": {
-        "item1": {
-          "year": "深耕行业",
-          "text": "持续服务汽车、工业与工程机械等领域客户。"
-        },
-        "item2": {
-          "year": "制造升级",
-          "text": "完善调合、灌装、仓储与检测闭环。"
-        },
-        "item3": {
-          "year": "网络拓展",
-          "text": "经销体系覆盖全国主要区域市场。"
-        },
-        "item4": {
-          "year": "合作深化",
-          "text": "与原料伙伴和渠道伙伴共建长期供应关系。"
-        }
-      }
-    },
     "stats": {
       "title": "工厂关键数据",
       "item1": {
@@ -307,8 +264,7 @@
     "certificates": {
       "title": "资质与证书",
       "subtitle": "展示支撑质量、安全与管理体系的相关证书。",
-      "alt": "企业证书 {n}",
-      "close": "关闭证书预览"
+      "alt": "企业证书 {n}"
     }
   },
   "products": {
@@ -528,8 +484,6 @@
       "addressValue": "中国山东省济宁市任城区运河经济开发区新材料产业园，辰光路与蓝天路交汇处南150米",
       "phoneLabel": "电话",
       "phoneValue": "400-661-0116",
-      "hoursLabel": "工作时间",
-      "hoursValue": "周一至周五 09:00 - 18:00",
       "whatsappLabel": "WhatsApp",
       "whatsappValue": "+86 139 5371 7716",
       "telegramLabel": "Telegram",
@@ -561,13 +515,10 @@
       "invalidEmail": "邮箱格式不正确。"
     },
     "social": {
-      "title": "社交与即时沟通",
       "wechatTip": "扫码或搜索微信号添加"
     }
   },
   "seo": {
-    "siteName": "Cerotd",
-    "titleTemplate": "%s | Cerotd",
     "home": {
       "title": "Cerotd | 润滑油与润滑脂制造商",
       "description": "赛罗特工厂直供工业油、车用油、润滑脂与防冻液，服务经销商与工业客户的长期采购。"
@@ -609,7 +560,6 @@
     "empty": "暂无已发布文章。",
     "backToList": "返回新闻列表",
     "previewImage": "预览第 {n} 张图片",
-    "imageAlt": "新闻正文图片 {n}",
-    "detailCta": "联系我们的团队"
+    "imageAlt": "新闻正文图片 {n}"
   }
 }
