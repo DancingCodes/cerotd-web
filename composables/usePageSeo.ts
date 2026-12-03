@@ -1,4 +1,5 @@
 type SeoValue = string | null | undefined
+type SeoType = 'website' | 'article'
 
 function resolveValue(value: SeoValue | Ref<SeoValue> | ComputedRef<SeoValue>) {
   return computed(() => {
@@ -16,6 +17,8 @@ export function usePageSeo(options: {
   description: SeoValue | Ref<SeoValue> | ComputedRef<SeoValue>
   path?: string
   image?: SeoValue | Ref<SeoValue> | ComputedRef<SeoValue>
+  imageAlt?: SeoValue | Ref<SeoValue> | ComputedRef<SeoValue>
+  type?: SeoType
   noindex?: boolean
 }) {
   const siteUrl = useSiteUrl()
@@ -23,6 +26,7 @@ export function usePageSeo(options: {
   const title = resolveValue(options.title)
   const description = resolveValue(options.description)
   const image = resolveValue(options.image)
+  const imageAlt = resolveValue(options.imageAlt)
   const path = options.path || route.path
   const canonical = computed(() => `${siteUrl}${path === '/' ? '' : path}`)
   const absoluteImage = computed(() => {
@@ -37,9 +41,11 @@ export function usePageSeo(options: {
     description: () => description.value,
     ogTitle: () => title.value,
     ogDescription: () => description.value,
-    ogType: 'website',
+    ogType: options.type || 'website',
+    ogSiteName: 'Cerotd',
     ogUrl: () => canonical.value,
     ogImage: () => absoluteImage.value,
+    ogImageAlt: () => imageAlt.value || title.value,
     twitterCard: 'summary_large_image',
     twitterTitle: () => title.value,
     twitterDescription: () => description.value,
@@ -48,6 +54,7 @@ export function usePageSeo(options: {
   })
 
   useHead({
+    title: () => title.value,
     link: [
       {
         rel: 'canonical',

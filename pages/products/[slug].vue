@@ -107,7 +107,8 @@ usePageSeo({
   title: computed(() => `${t(product.value!.name)} | Cerotd`),
   description: computed(() => t(product.value!.summary) || t(product.value!.description)),
   path: `/products/${slug.value}`,
-  image: computed(() => product.value?.images?.[0] || null)
+  image: computed(() => product.value?.images?.[0] || null),
+  imageAlt: computed(() => t(product.value!.name))
 })
 
 const siteUrl = useSiteUrl()

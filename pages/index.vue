@@ -293,7 +293,9 @@ const marketPoints: MarketPoint[] = [
 const marketDisplayNames = computed(() => new Intl.DisplayNames([locale.value], { type: 'region' }))
 
 usePageSeo({
-  title: computed(() => t('seo.home.title')),
+  title: computed(() => locale.value === 'zh'
+    ? 'Cerotd | 润滑油与润滑脂制造商'
+    : 'Cerotd | Industrial Lubricant & Grease Manufacturer'),
   description: computed(() => t('seo.home.description')),
   path: '/'
 })
@@ -304,10 +306,22 @@ useHead({
       type: 'application/ld+json' as 'application/json',
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
-        '@type': 'Organization',
-        name: 'Cerotd',
-        url: useSiteUrl(),
-        logo: `${useSiteUrl()}/images/logo.webp`
+        '@graph': [
+          {
+            '@type': 'Organization',
+            '@id': `${useSiteUrl()}/#organization`,
+            name: 'Cerotd',
+            url: useSiteUrl(),
+            logo: `${useSiteUrl()}/images/logo.webp`
+          },
+          {
+            '@type': 'WebSite',
+            '@id': `${useSiteUrl()}/#website`,
+            name: 'Cerotd',
+            url: useSiteUrl(),
+            publisher: { '@id': `${useSiteUrl()}/#organization` }
+          }
+        ]
       })
     }
   ]

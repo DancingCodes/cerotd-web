@@ -76,7 +76,9 @@ usePageSeo({
   title: computed(() => `${t(article.value!.title)} | Cerotd`),
   description: computed(() => t(article.value!.body).slice(0, 160)),
   path: `/news/${slug.value}`,
-  image: computed(() => article.value?.coverUrl || null)
+  image: computed(() => article.value?.coverUrl || null),
+  imageAlt: computed(() => t(article.value!.title)),
+  type: 'article'
 })
 
 const siteUrl = useSiteUrl()
@@ -138,6 +140,16 @@ const newsBreadcrumbJsonLd = computed(() => {
 })
 
 useHead({
+  meta: [
+    {
+      property: 'article:published_time',
+      content: () => article.value?.publishedAt || ''
+    },
+    {
+      property: 'article:modified_time',
+      content: () => article.value?.updatedAt || article.value?.publishedAt || ''
+    }
+  ],
   script: computed(() => {
     const scripts = []
     if (articleJsonLd.value) {
