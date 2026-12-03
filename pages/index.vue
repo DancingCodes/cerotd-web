@@ -382,6 +382,7 @@ const facilityImages = computed<FacilityImage[]>(() => {
     { tab: 'production', src: '/images/工厂实拍，看得见的供货能力/生产/机械臂.webp', caption: t('home.facility.captions.production3') },
     { tab: 'production', src: '/images/工厂实拍，看得见的供货能力/生产/室内储罐与工艺罐.webp', caption: t('home.facility.captions.production4') },
     { tab: 'production', src: '/images/工厂实拍，看得见的供货能力/生产/调和釜.webp', caption: t('home.facility.captions.production5') },
+    { tab: 'production', src: '/images/工厂实拍，看得见的供货能力/生产/自动化产线与成品仓储.webp', caption: t('home.facility.captions.production6') },
     { tab: 'laboratory', src: '/images/工厂实拍，看得见的供货能力/化验室/杠杆式四球摩擦试验机.webp', caption: t('home.facility.captions.lab1') },
     { tab: 'laboratory', src: '/images/工厂实拍，看得见的供货能力/化验室/高温高剪切动力粘度测定器.webp', caption: t('home.facility.captions.lab2') },
     { tab: 'laboratory', src: '/images/工厂实拍，看得见的供货能力/化验室/精密研发实验室.webp', caption: t('home.facility.captions.lab3') },
