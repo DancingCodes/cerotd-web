@@ -43,7 +43,7 @@
     "badge": "Industrial Lubricant Manufacturer",
     "hero": {
       "title": "FACTORY-DIRECT INDUSTRIAL OILS & GREASES",
-      "subtitle": "Automotive, industrial and construction lubricants for distributors and fleet buyers — bulk supply, stable batches, OEM available.",
+      "subtitle": "Automotive, industrial and construction lubricants for distributors and fleet buyers — bulk supply, consistent quality, OEM available.",
       "ctaPrimary": "View Products",
       "ctaSecondary": "Request a Quote"
     },
@@ -388,7 +388,7 @@
         },
         "item3": {
           "name": "Portfolio coverage",
-          "desc": "Automotive, industrial and specialty lubricants for one-stop combination buying."
+          "desc": "Automotive, industrial and specialty lubricants for consolidated purchasing."
         },
         "item4": {
           "name": "Feedstock system",
@@ -398,7 +398,7 @@
     },
     "compare": {
       "title": "WHAT WORKING WITH US FEELS LIKE",
-      "subtitle": "Compared with traders or catalog-only quoting, we focus on an executable supply relationship.",
+      "subtitle": "Compared with traders or catalog-only quoting, we focus on building a reliable, long-term supply partnership.",
       "items": {
         "item1": {
           "name": "Factory-direct",
@@ -424,7 +424,7 @@
         },
         "item2": {
           "name": "Better product fit",
-          "desc": "Match grades to equipment and duty conditions to cut wrong-spec cost."
+          "desc": "Match grades to equipment and operating conditions to reduce the cost of choosing the wrong specification."
         },
         "item3": {
           "name": "Faster alignment",
@@ -504,7 +504,7 @@
       "message": "Message",
       "submit": "Submit",
       "tip": "Fields marked with * are required. Our sales team will reply within 24 hours.",
-      "notice": "Notice: We are a factory, not a retail store or a trading company; we accept only full-container or large-volume orders. Our sales team will contact you within 24 hours; please check for the message and provide a reply.",
+      "notice": "Notice: We are a factory, not a retail store or a trading company; we accept only full-container or large-volume orders. Our sales team will contact you within 24 hours; please check your messages and reply when contacted.",
       "submitting": "Submitting...",
       "success": "Thanks. Your inquiry has been received. We will contact you within 24 hours.",
       "error": "Submission failed. Please try again or reach us by phone / WhatsApp.",
