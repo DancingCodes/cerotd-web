@@ -83,6 +83,14 @@ usePageSeo({
 
 const siteUrl = useSiteUrl()
 
+function absoluteAssetUrl(value: string) {
+  try {
+    return new URL(value, `${siteUrl}/`).toString()
+  } catch {
+    return value
+  }
+}
+
 const articleJsonLd = computed(() => {
   if (!article.value) return null
   return {
@@ -90,9 +98,7 @@ const articleJsonLd = computed(() => {
     '@type': 'Article',
     headline: t(article.value.title),
     description: t(article.value.body).slice(0, 160),
-    image: article.value.coverUrl
-      ? [`${siteUrl}${article.value.coverUrl.startsWith('/') ? article.value.coverUrl : '/' + article.value.coverUrl}`]
-      : undefined,
+    image: article.value.coverUrl ? [absoluteAssetUrl(article.value.coverUrl)] : undefined,
     datePublished: article.value.publishedAt,
     dateModified: article.value.updatedAt || article.value.publishedAt,
     mainEntityOfPage: `${siteUrl}/news/${article.value.slug}`,
