@@ -16,11 +16,11 @@
     <section class="bg-white py-18 pb-24">
       <UContainer :class="article.images.length ? 'max-w-295' : 'max-w-205'" class="px-6">
         <div :class="article.images.length ? 'grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12' : ''">
-          <article class="min-w-0 break-words whitespace-pre-wrap text-[17px] leading-[1.8] text-[#1f2937]">{{ t(article.body) }}</article>
+          <article class="min-w-0 wrap-break-word whitespace-pre-wrap text-[17px] leading-[1.8] text-[#1f2937]">{{ t(article.body) }}</article>
           <div v-if="article.images.length" class="grid grid-cols-2 content-start gap-3">
             <button v-for="(src, index) in article.images" :key="`${src}-${index}`" type="button"
               :class="article.images.length === 1 ? 'col-span-2' : ''"
-              class="aspect-[4/3] cursor-zoom-in overflow-hidden rounded-sm bg-[#f3f4f6]"
+              class="aspect-4/3 cursor-zoom-in overflow-hidden rounded-sm bg-[#f3f4f6]"
               :aria-label="i18nT('news.previewImage', { n: index + 1 })" @click="openGalleryImage(index)">
               <img :src="src" :alt="i18nT('news.imageAlt', { n: index + 1 })"
                 class="size-full object-contain" loading="lazy" decoding="async" />
