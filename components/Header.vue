@@ -16,11 +16,7 @@
             {{ $t('common.contact') }}
           </NuxtLink>
 
-          <button type="button"
-            class="min-h-10 cursor-pointer px-1 text-[14px] font-semibold text-[#66707c] transition-colors hover:text-[#0f4c56]"
-            @click="toggleLocale">
-            {{ locale === 'en' ? '中文' : 'EN' }}
-          </button>
+          <USelect v-model="selectedLocale" :items="localeOptions" value-key="value" class="w-32" :aria-label="$t('common.language')" />
         </div>
 
         <button type="button"
@@ -45,11 +41,7 @@
           @click="mobileMenuOpen = false">
           {{ $t('common.contact') }}
         </NuxtLink>
-        <button type="button"
-          class="mt-1 flex min-h-11 self-end cursor-pointer items-center px-1 text-[14px] font-semibold text-[#66707c] transition-colors hover:text-[#0f4c56]"
-          @click="toggleLocale">
-          {{ locale === 'en' ? '中文' : 'EN' }}
-        </button>
+        <USelect v-model="selectedLocale" :items="localeOptions" value-key="value" class="mt-2 w-full" :aria-label="$t('common.language')" />
       </div>
   </header>
 </template>
@@ -60,7 +52,9 @@ type NavItem = {
   label: string
 }
 
-const { locale, setLocale } = useI18n()
+const { locale, locales, setLocale } = useI18n()
+const selectedLocale = computed({ get: () => locale.value, set: (value) => { void setLocale(value) } })
+const localeOptions = computed(() => locales.value.map(item => ({ label: item.name, value: item.code })))
 const mobileMenuOpen = ref(false)
 
 const navItems: NavItem[] = [
@@ -79,8 +73,4 @@ function isNavActive(to: string) {
   return route.path === to || route.path.startsWith(`${to}/`)
 }
 
-const toggleLocale = async () => {
-  const nextLocale = locale.value === 'en' ? 'zh' : 'en'
-  await setLocale(nextLocale)
-}
 </script>

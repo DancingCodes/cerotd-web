@@ -34,7 +34,7 @@
 </template>
 
 <script setup lang="ts">
-type Localized = { en: string; zh: string }
+type Localized = { en: string; zh: string; ru: string; es: string }
 
 type NewsItem = {
   slug: string

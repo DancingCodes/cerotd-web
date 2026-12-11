@@ -1,0 +1,566 @@
+{
+  "common": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "products": "Productos",
+    "services": "Servicios",
+    "advantages": "Ventajas",
+    "contact": "Contacto",
+    "learnMore": "Más información",
+    "viewProducts": "Ver productos",
+    "mediaBlank": "Imagen",
+    "news": "Noticias",
+    "showMore": "Mostrar más",
+    "prev": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "backToTop": "Volver arriba",
+    "close": "Cerrar",
+    "language": "Idioma"
+  },
+  "footer": {
+    "tagline": "Fabricante de lubricantes industriales y grasas: I+D, producción, control de calidad y exportación.",
+    "companyTitle": "Empresa",
+    "contactTitle": "Contacto",
+    "aboutUs": "Sobre nosotros",
+    "ourServices": "Asistencia",
+    "ourAdvantages": "Ventajas",
+    "location": "150 m al sur del cruce de las calles Chenguang y Lantian, Parque Industrial de Nuevos Materiales, Zona de Desarrollo Económico de Yunhe, distrito de Rencheng, Jining, Shandong, China",
+    "phone": "400-661-0116",
+    "copyright": "Cerotd (Shandong) Lubrication Technology Co., Ltd. Todos los derechos reservados.",
+    "wechatTitle": "WeChat",
+    "wechatId": "13953717716",
+    "trustTitle": "Certificaciones",
+    "trustItems": {
+      "item1": "ISO 9001 — Calidad",
+      "item2": "ISO 14001 — Medio ambiente",
+      "item3": "ISO 45001 — Seguridad y salud",
+      "item4": "Ensayos y aprobación de laboratorio"
+    },
+    "trustLink": "Ver certificados"
+  },
+  "home": {
+    "badge": "Fabricante de lubricantes",
+    "hero": {
+      "title": "Aceites lubricantes y grasas directamente de fábrica",
+      "subtitle": "Soluciones para automoción, industria y maquinaria para distribuidores y flotas. Suministro al por mayor, calidad constante por lote y fabricación OEM.",
+      "ctaPrimary": "Ver productos",
+      "ctaSecondary": "Solicitar presupuesto"
+    },
+    "advantages": {
+      "title": "Por qué elegirnos",
+      "subtitle": "Suministro directo de fábrica, calidad constante y un sistema de control verificable.",
+      "items": {
+        "item1": {
+          "name": "I+D y ensayos de precisión",
+          "desc": "La I+D y los ensayos profesionales respaldan la mejora de productos y la verificación de calidad."
+        },
+        "item2": {
+          "name": "Suministro directo de fábrica",
+          "desc": "Suministro del fabricante para pedidos de contenedor completo y compras a largo plazo."
+        },
+        "item3": {
+          "name": "Asistencia a la exportación",
+          "desc": "Coordinación de embalaje, documentación y transporte para exportaciones fiables."
+        },
+        "item4": {
+          "name": "OEM y marca privada",
+          "desc": "Opciones OEM y de marca privada con embalaje personalizado y programas de productos."
+        }
+      },
+      "link": "Ver ventajas"
+    },
+    "cta": {
+      "title": "¿Listo para empezar a colaborar?",
+      "subtitle": "Cuéntenos su mercado, especificaciones y volumen de compra. Nuestro equipo responderá pronto.",
+      "button": "Contáctenos"
+    },
+    "stats": {
+      "item1": {
+        "value": "28,000㎡",
+        "label": "Superficie de la planta"
+      },
+      "item2": {
+        "value": "15,000m³",
+        "label": "Almacenamiento de aceite base"
+      },
+      "item3": {
+        "value": "20+",
+        "label": "Líneas de producción"
+      },
+      "item4": {
+        "value": "100,000+",
+        "label": "Capacidad anual, toneladas"
+      }
+    },
+    "lab": {
+      "title": "Laboratorio propio",
+      "subtitle": "El centro de I+D cuenta con equipos profesionales para verificar las materias primas y los productos terminados.",
+      "point1": "Centro de I+D de más de 800 m² con un equipo de 7 investigadores.",
+      "point2": "72 instrumentos analíticos, incluidos 41 equipos de ensayo de lubricantes.",
+      "point3": "Ensayos de hasta 21 indicadores de lubricantes para mantener la uniformidad entre lotes.",
+      "link": "Ver capacidades y certificados",
+      "playVideo": "Reproducir vídeo del laboratorio",
+      "items": {
+        "item1": {
+          "name": "Inspección de materias primas",
+          "desc": "Verificamos los aceites base y aditivos antes de la mezcla."
+        },
+        "item2": {
+          "name": "Control del proceso",
+          "desc": "Supervisamos los indicadores clave de calidad durante la producción."
+        },
+        "item3": {
+          "name": "Ensayos del producto terminado",
+          "desc": "Cada lote se somete a ensayos de laboratorio antes de su aprobación."
+        },
+        "item4": {
+          "name": "Aprobación del envío",
+          "desc": "Solo se envían lotes conformes, con registros trazables."
+        }
+      }
+    },
+    "facility": {
+      "title": "Imágenes reales de la fábrica y su capacidad de suministro",
+      "subtitle": "Conozca las instalaciones, las líneas de producción y el laboratorio.",
+      "cta": "Sobre la empresa",
+      "tabs": {
+        "plant": "Planta",
+        "production": "Producción",
+        "laboratory": "Laboratorio"
+      },
+      "captions": {
+        "plant1": "Exterior de la planta",
+        "plant2": "Parque de tanques al aire libre",
+        "plant3": "Zona de productos terminados",
+        "production1": "Línea de producción automatizada",
+        "production2": "Máquina de llenado",
+        "production3": "Brazo robótico",
+        "production4": "Tanques interiores de almacenamiento y proceso",
+        "production5": "Tanque de mezcla",
+        "production6": "Línea automatizada y almacén de productos terminados",
+        "lab1": "Máquina de ensayo de fricción de cuatro bolas con palanca",
+        "lab2": "Viscosímetro de alta temperatura y alto cizallamiento",
+        "lab3": "Laboratorio de I+D de precisión",
+        "lab4": "Equipo de ensayo de evaporación de lubricantes",
+        "lab5": "Medidor de densidad de productos petrolíferos",
+        "lab6": "Equipo de ensayo de protección contra la herrumbre"
+      }
+    },
+    "exportServices": {
+      "title": "Servicios de exportación para clientes internacionales",
+      "subtitle": "Desde el embalaje de marca privada hasta la carga del contenedor, acompañamos los pedidos de lubricantes desde la fábrica hasta su destino.",
+      "items": {
+        "item1": {
+          "name": "Embalaje personalizado",
+          "desc": "Coordinamos envases, etiquetas, cajas y requisitos de marca privada para su mercado."
+        },
+        "item2": {
+          "name": "Exportación en contenedor completo",
+          "desc": "Planificamos envíos paletizados o en contenedores para un suministro estable y pedidos recurrentes."
+        },
+        "item3": {
+          "name": "Documentación aduanera",
+          "desc": "Preparamos facturas comerciales, listas de empaque y demás documentos de exportación necesarios."
+        },
+        "item4": {
+          "name": "Coordinación logística",
+          "desc": "Colaboramos con transitarios y transportistas para coordinar reservas, carga y seguimiento del transporte."
+        }
+      },
+      "cta": "Hablemos de sus necesidades de exportación"
+    },
+    "partners": {
+      "title": "Socios de materias primas y tecnología",
+      "subtitle": "Colaboramos con proveedores globales de aceites base y aditivos para mantener la calidad de las fórmulas."
+    },
+    "lines": {
+      "title": "Principales líneas de productos",
+      "subtitle": "Explore categorías para automoción, industria y aplicaciones especiales."
+    },
+    "market": {
+      "title": "Fabricación china {separator} para mercados globales",
+      "subtitle": "Los lubricantes Cerotd llegan a numerosos países. Ofrecemos soluciones integrales a clientes de todo el mundo.",
+      "imageAlt": "Mapa mundial de mercados"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Sobre Cerotd",
+      "subtitle": "Fabricante especializado en aceites lubricantes y grasas"
+    },
+    "intro": {
+      "title": "Fabricante integral de lubricantes",
+      "p1": "Cerotd (Shandong) Lubrication Technology Co., Ltd. integra I+D, producción, ventas, formación técnica y logística. Situada en el Parque Industrial de Nuevos Materiales del distrito de Rencheng, Jining, Shandong, ofrece soluciones para automoción, industria y maquinaria de construcción.",
+      "p2": "Con 20 años de experiencia, ofrecemos más de 100 productos y atendemos a más de 1.000 distribuidores en más de 20 provincias. Nuestra fábrica permite una producción a gran escala y entregas fiables, con una producción y ventas anuales de hasta 150.000 toneladas.",
+      "p3": "Nos guiamos por la profesionalidad, la dedicación y el compromiso. Junto con nuestros socios, desarrollamos soluciones de lubricación más eficientes y sostenibles."
+    },
+    "values": {
+      "title": "Lo que valoramos",
+      "items": {
+        "item1": {
+          "name": "Calidad verificable",
+          "desc": "Las certificaciones, las pruebas antes del envío y la trazabilidad generan confianza B2B."
+        },
+        "item2": {
+          "name": "Enfoque en las condiciones reales",
+          "desc": "Adaptamos los productos a la carga, la temperatura y los ciclos de mantenimiento."
+        },
+        "item3": {
+          "name": "Suministro a largo plazo",
+          "desc": "La capacidad de producción y la logística respaldan las compras recurrentes."
+        }
+      }
+    },
+    "stats": {
+      "title": "Cifras clave de la fábrica",
+      "item1": {
+        "value": "28,000㎡",
+        "label": "Superficie de la planta"
+      },
+      "item2": {
+        "value": "15,000m³",
+        "label": "Capacidad de almacenamiento de aceite base"
+      },
+      "item3": {
+        "value": "20+",
+        "label": "Líneas de producción"
+      },
+      "item4": {
+        "value": "100,000+",
+        "label": "Capacidad anual, toneladas"
+      }
+    },
+    "trust": {
+      "title": "Certificaciones y capacidades",
+      "subtitle": "Información para evaluar rápidamente al proveedor. A continuación encontrará certificados e imágenes de la fábrica.",
+      "items": {
+        "item1": {
+          "name": "ISO 9001",
+          "desc": "Gestión de calidad"
+        },
+        "item2": {
+          "name": "ISO 14001",
+          "desc": "Gestión medioambiental"
+        },
+        "item3": {
+          "name": "ISO 45001",
+          "desc": "Seguridad y salud laboral"
+        },
+        "item4": {
+          "name": "Ensayos de laboratorio",
+          "desc": "Verificación de indicadores clave antes de la entrega"
+        },
+        "item5": {
+          "name": "Suministro fiable",
+          "desc": "Preparado para compras al por mayor a largo plazo"
+        },
+        "item6": {
+          "name": "Materias primas globales",
+          "desc": "Alianzas de aceites base y aditivos"
+        }
+      }
+    },
+    "certificates": {
+      "title": "Certificaciones",
+      "subtitle": "Certificados que respaldan la calidad, la seguridad y los sistemas de gestión.",
+      "alt": "Certificado de la empresa {n}"
+    }
+  },
+  "products": {
+    "hero": {
+      "title": "Productos",
+      "subtitle": "Explore las soluciones de lubricación y mantenimiento de Cerotd por serie y especificación."
+    },
+    "listTitle": "Todos los productos",
+    "listSubtitle": "Consulte los productos publicados por categoría. Puede confirmar los detalles mediante una consulta.",
+    "detailCta": "Solicitar información",
+    "backToList": "Volver a productos",
+    "specsTitle": "Especificaciones",
+    "relatedTitle": "Productos relacionados",
+    "filterAll": "Todas las categorías",
+    "loading": "Cargando productos…",
+    "empty": "Todavía no hay productos publicados."
+  },
+  "services": {
+    "hero": {
+      "title": "Servicios y colaboración",
+      "subtitle": "Asistencia en cada etapa, desde la selección del producto hasta la producción y la entrega."
+    },
+    "list": {
+      "title": "Asistencia en compras y puesta en uso",
+      "items": {
+        "item1": {
+          "name": "Evaluación y selección",
+          "desc": "Recomendamos productos según el equipo, la carga, la temperatura y el ciclo de mantenimiento."
+        },
+        "item2": {
+          "name": "Confirmación y producción",
+          "desc": "Confirmamos especificaciones, embalaje y plazos, y suministramos desde nuestras líneas de producción."
+        },
+        "item3": {
+          "name": "Formación técnica",
+          "desc": "Ayudamos a los equipos comerciales y operativos a utilizar los productos correctamente y evitar errores."
+        },
+        "item4": {
+          "name": "Logística y mejora continua",
+          "desc": "Coordinamos las entregas y mejoramos las recomendaciones según los resultados de uso."
+        }
+      }
+    },
+    "process": {
+      "title": "Proceso de colaboración",
+      "subtitle": "Cuatro pasos desde la consulta hasta el envío.",
+      "items": {
+        "item1": {
+          "step": "01",
+          "name": "Consulta",
+          "desc": "Indique el mercado, las especificaciones, el embalaje y el volumen."
+        },
+        "item2": {
+          "step": "02",
+          "name": "Selección confirmada",
+          "desc": "Acordamos el producto y las condiciones técnicas y comerciales."
+        },
+        "item3": {
+          "step": "03",
+          "name": "Producción y control de calidad",
+          "desc": "Mezcla, ensayos de laboratorio y aprobación del lote."
+        },
+        "item4": {
+          "step": "04",
+          "name": "Envío",
+          "desc": "Embalaje, coordinación logística y seguimiento de la entrega."
+        }
+      }
+    },
+    "audience": {
+      "title": "A quiénes atendemos",
+      "subtitle": "Identifique su perfil antes de pasar a la selección y la entrega.",
+      "items": {
+        "item1": {
+          "name": "Distribuidores y socios comerciales",
+          "desc": "Para socios regionales que necesitan suministro fiable, un catálogo claro y asistencia continua."
+        },
+        "item2": {
+          "name": "Flotas y compradores industriales",
+          "desc": "Para equipos que seleccionan según las condiciones de uso y requieren entregas constantes a largo plazo."
+        },
+        "item3": {
+          "name": "OEM y personalización",
+          "desc": "Acordamos la viabilidad y el pedido mínimo para envases, etiquetas o fórmulas personalizados."
+        }
+      }
+    },
+    "checklist": {
+      "title": "Información útil antes de consultar",
+      "subtitle": "La información completa agiliza la selección y la confirmación de plazos.",
+      "items": {
+        "item1": "Tipo de equipo y condiciones de uso: carga, temperatura y ciclo de mantenimiento",
+        "item2": "Familia de productos o especificación y viscosidad de referencia",
+        "item3": "Formato de envase y volumen de compra estimado",
+        "item4": "Mercado de destino y plazo deseado",
+        "item5": "Necesidades de formación, marca privada o asistencia a la exportación"
+      }
+    },
+    "cta": {
+      "title": "¿Listo para hablar de su pedido?",
+      "subtitle": "Cuéntenos sus condiciones de uso, especificaciones y volumen. Responderemos pronto.",
+      "button": "Ir a contacto"
+    }
+  },
+  "advantages": {
+    "hero": {
+      "title": "Ventajas",
+      "subtitle": "Suministro directo de fábrica, selección según las condiciones de uso y entregas fiables para colaboraciones B2B a largo plazo."
+    },
+    "pillars": {
+      "title": "Capacidades que nos respaldan",
+      "subtitle": "Consulte los detalles en Nosotros. Aquí explicamos cómo nuestras capacidades facilitan sus compras.",
+      "items": {
+        "item1": {
+          "name": "Fabricación y almacenamiento",
+          "desc": "Planta, tanques y líneas de llenado propias para entregas a gran escala en varios formatos."
+        },
+        "item2": {
+          "name": "Certificaciones y ensayos",
+          "desc": "Los sistemas ISO y los ensayos permiten verificar los indicadores y trazar los lotes."
+        },
+        "item3": {
+          "name": "Amplitud de catálogo",
+          "desc": "Lubricantes de automoción, industriales y especiales para compras integrales."
+        },
+        "item4": {
+          "name": "Red de materias primas",
+          "desc": "Las alianzas con proveedores de aceites base y aditivos respaldan la calidad de las fórmulas."
+        }
+      }
+    },
+    "compare": {
+      "title": "Ventajas de colaborar con nosotros",
+      "subtitle": "Nos centramos en una relación de suministro fiable y duradera, con asistencia práctica en cada pedido.",
+      "items": {
+        "item1": {
+          "name": "Directamente de fábrica",
+          "desc": "Como fabricantes, coordinamos directamente la capacidad y los plazos para pedidos grandes y contenedores completos."
+        },
+        "item2": {
+          "name": "Adaptación a las condiciones de uso",
+          "desc": "Ofrecemos combinaciones de productos y recomendaciones técnicas para sus equipos."
+        },
+        "item3": {
+          "name": "Entregas constantes",
+          "desc": "La producción, los ensayos y el control de calidad mantienen la uniformidad en pedidos recurrentes."
+        }
+      }
+    },
+    "outcomes": {
+      "title": "Servicios de valor añadido",
+      "subtitle": "Lo esencial son unos resultados de colaboración previsibles.",
+      "items": {
+        "item1": {
+          "name": "Mayor fiabilidad de suministro",
+          "desc": "Las líneas propias y los ensayos reducen el riesgo de desabastecimiento y las variaciones entre lotes."
+        },
+        "item2": {
+          "name": "Mejor selección de productos",
+          "desc": "La selección según el equipo y el uso reduce los costes de elegir una especificación incorrecta."
+        },
+        "item3": {
+          "name": "Coordinación más ágil",
+          "desc": "El contacto directo con la fábrica agiliza la confirmación de especificaciones, envases y plazos."
+        },
+        "item4": {
+          "name": "Colaboración a largo plazo",
+          "desc": "El suministro está preparado para compras recurrentes de distribuidores y clientes industriales."
+        },
+        "item5": {
+          "name": "Materiales de marketing",
+          "desc": "Proporcionamos información de producto y material promocional para nuestros socios."
+        },
+        "item6": {
+          "name": "Ensayos y certificaciones",
+          "desc": "Los datos de ensayo y los certificados facilitan la entrada en los mercados de destino."
+        }
+      }
+    },
+    "assurance": {
+      "title": "Garantías de entrega y colaboración",
+      "subtitle": "Etapas claras para compras, personal técnico y almacén.",
+      "items": {
+        "item1": {
+          "name": "Definición de requisitos",
+          "desc": "Confirmamos especificaciones, envases, volumen y mercado antes de planificar la producción."
+        },
+        "item2": {
+          "name": "Aprobación de calidad",
+          "desc": "Solo enviamos tras superar los ensayos; los lotes no conformes no se entregan."
+        },
+        "item3": {
+          "name": "Plazos transparentes",
+          "desc": "Informamos sobre la producción y los hitos del envío de cada pedido."
+        },
+        "item4": {
+          "name": "Asistencia posventa",
+          "desc": "Ofrecemos formación y atendemos sus comentarios para mejorar el suministro."
+        }
+      }
+    },
+    "cta": {
+      "title": "¿Quiere valorar una colaboración?",
+      "subtitle": "Envíenos las condiciones de uso, especificaciones y volumen, o consulte primero nuestros productos e instalaciones.",
+      "button": "Contáctenos",
+      "secondary": "Ver productos"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contacto",
+      "subtitle": "Suministro directo de fábrica para pedidos grandes y de contenedor completo"
+    },
+    "info": {
+      "title": "Datos de contacto",
+      "addressLabel": "Dirección",
+      "addressValue": "150 metros al sur del cruce de las calles Chenguang y Lantian, Parque Industrial de Nuevos Materiales, Zona de Desarrollo Económico de Yunhe, distrito de Rencheng, Jining, Shandong, China.",
+      "phoneLabel": "Teléfono",
+      "phoneValue": "400-661-0116",
+      "whatsappLabel": "WhatsApp",
+      "whatsappValue": "+86 139 5371 7716",
+      "telegramLabel": "Telegram",
+      "telegramValue": "{'@'}cerotdshand",
+      "wechatLabel": "WeChat",
+      "wechatValue": "13953717716",
+      "facebookLabel": "Facebook",
+      "facebookValue": "Cerotd Lubricating Oil",
+      "instagramLabel": "Instagram",
+      "instagramValue": "{'@'}hanxiansheng889"
+    },
+    "form": {
+      "title": "Envíenos un mensaje",
+      "name": "Nombre",
+      "company": "Empresa",
+      "email": "Correo electrónico",
+      "phone": "Teléfono / WhatsApp",
+      "message": "Su consulta",
+      "submit": "Enviar",
+      "tip": "Los campos con * son obligatorios. Nuestro equipo comercial responderá en 24 horas.",
+      "notice": "Aviso: somos fabricantes, no una tienda minorista ni una empresa comercial. Aceptamos pedidos grandes y de contenedor completo.",
+      "submitting": "Enviando…",
+      "success": "Gracias. Hemos recibido su consulta y nos pondremos en contacto en 24 horas.",
+      "error": "No se pudo enviar. Inténtelo de nuevo más tarde o contáctenos por teléfono / WhatsApp.",
+      "requiredName": "Introduzca su nombre.",
+      "requiredCompany": "Introduzca el nombre de su empresa.",
+      "requiredEmail": "Introduzca su correo electrónico.",
+      "requiredPhone": "Introduzca su teléfono o WhatsApp.",
+      "invalidEmail": "Introduzca un correo electrónico válido."
+    },
+    "social": {
+      "wechatTip": "Escanee el código o busque el ID de WeChat para conectar"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Cerotd | Fabricante de aceites lubricantes y grasas",
+      "description": "Aceites industriales y de automoción, grasas y refrigerantes directamente de fábrica para distribuidores y clientes industriales."
+    },
+    "about": {
+      "title": "Sobre Cerotd",
+      "description": "Conozca Cerotd, sus instalaciones, cifras de producción y certificaciones."
+    },
+    "products": {
+      "title": "Productos lubricantes Cerotd",
+      "description": "Productos Cerotd: aceites de motor, engranajes e hidráulicos, grasas y anticongelantes."
+    },
+    "services": {
+      "title": "Servicios y colaboración con Cerotd",
+      "description": "Desde la consulta y selección hasta la producción, el control de calidad y la logística."
+    },
+    "advantages": {
+      "title": "Por qué elegir Cerotd",
+      "description": "Suministro directo de fábrica, selección de lubricantes y servicio fiable para clientes B2B."
+    },
+    "contact": {
+      "title": "Contacto con Cerotd",
+      "description": "Contacte con Cerotd para consultar especificaciones, OEM y pedidos al por mayor."
+    },
+    "news": {
+      "title": "Noticias de Cerotd",
+      "description": "Actualizaciones de Cerotd, lanzamientos de productos, análisis del sector y ferias."
+    }
+  },
+  "news": {
+    "hero": {
+      "title": "Noticias y novedades",
+      "subtitle": "Noticias de Cerotd, lanzamientos de productos y análisis del sector."
+    },
+    "listTitle": "Últimos artículos",
+    "listSubtitle": "Novedades sobre fabricación, productos y mercado.",
+    "filterAll": "Todas",
+    "loading": "Cargando noticias…",
+    "empty": "Todavía no hay artículos publicados.",
+    "backToList": "Volver a noticias",
+    "previewImage": "Vista previa de imagen {n}",
+    "imageAlt": "Imagen del artículo {n}"
+  }
+}

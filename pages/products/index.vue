@@ -66,7 +66,7 @@
 <script setup lang="ts">
 import { productCategories } from '~/shared/product-categories'
 
-type Localized = { en: string; zh: string }
+type Localized = { en: string; zh: string; ru: string; es: string }
 
 type ProductItem = {
   slug: string

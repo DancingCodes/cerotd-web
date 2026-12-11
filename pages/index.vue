@@ -293,9 +293,7 @@ const marketPoints: MarketPoint[] = [
 const marketDisplayNames = computed(() => new Intl.DisplayNames([locale.value], { type: 'region' }))
 
 usePageSeo({
-  title: computed(() => locale.value === 'zh'
-    ? 'Cerotd | 润滑油与润滑脂制造商'
-    : 'Cerotd | Industrial Lubricant & Grease Manufacturer'),
+  title: computed(() => t('seo.home.title')),
   description: computed(() => t('seo.home.description')),
   path: '/'
 })

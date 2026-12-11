@@ -78,7 +78,7 @@
 
 
 <script setup lang="ts">
-type Localized = { en: string; zh: string }
+type Localized = { en: string; zh: string; ru: string; es: string }
 
 type ProductItem = {
   slug: string
@@ -87,7 +87,7 @@ type ProductItem = {
   summary: Localized
   description: Localized
   images: string[]
-  specs: { en: string[]; zh: string[] }
+  specs: { en: string[]; zh: string[]; ru: string[]; es: string[] }
 }
 
 const route = useRoute()
@@ -202,7 +202,7 @@ const relatedProducts = computed(() => {
 
 const localizedSpecs = computed(() => {
   if (!product.value) return []
-  return locale.value === 'zh' ? product.value.specs.zh : product.value.specs.en
+  return product.value.specs[locale.value]
 })
 
 const activeIndex = ref(0)

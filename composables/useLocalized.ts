@@ -1,8 +1,8 @@
 export function useLocalized() {
   const { locale } = useI18n()
 
-  return (value?: { en: string; zh: string } | null) => {
+  return (value?: { en: string; zh: string; ru: string; es: string } | null) => {
     if (!value) return ''
-    return locale.value === 'zh' ? value.zh : value.en
+    return value[locale.value]
   }
 }
