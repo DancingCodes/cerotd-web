@@ -9,6 +9,12 @@ type SitemapItem = {
 type ListResponse = { items: SitemapItem[] }
 
 const staticPaths = ['/', '/products', '/news', '/services', '/advantages', '/about', '/contact']
+const locales = [
+  { code: 'en', prefix: '' },
+  { code: 'zh-CN', prefix: '/zh' },
+  { code: 'ru-RU', prefix: '/ru' },
+  { code: 'es-ES', prefix: '/es' }
+] as const
 
 function escapeXml(value: string) {
   return value.replace(/[&<>"']/g, character => ({
@@ -38,24 +44,21 @@ export default defineEventHandler(async (event) => {
     publishedSlugs('/api/news')
   ])
   const paths = [
-    ...staticPaths,
-    ...products.map(item => ({
-      path: `/products/${encodeURIComponent(item.slug)}`,
-      lastmod: sitemapDate(item.updatedAt || item.createdAt)
-    })),
-    ...news.map(item => ({
-      path: `/news/${encodeURIComponent(item.slug)}`,
-      lastmod: sitemapDate(item.updatedAt || item.publishedAt || item.createdAt)
-    }))
+    ...staticPaths.map(path => ({ path, lastmod: null })),
+    ...products.map(item => ({ path: `/products/${encodeURIComponent(item.slug)}`, lastmod: sitemapDate(item.updatedAt || item.createdAt) })),
+    ...news.map(item => ({ path: `/news/${encodeURIComponent(item.slug)}`, lastmod: sitemapDate(item.updatedAt || item.publishedAt || item.createdAt) }))
   ]
 
-  const entries = paths.map((entry) => {
-    const path = typeof entry === 'string' ? entry : entry.path
-    const lastmod = typeof entry === 'string' ? null : entry.lastmod
-    return `  <url><loc>${escapeXml(siteUrl + path)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`
-  })
+  const entries = paths.flatMap((entry) => locales.map((locale) => {
+    const localizedPath = `${locale.prefix}${entry.path === '/' ? '' : entry.path}` || '/'
+    const alternates = locales.map((alternate) => {
+      const alternatePath = `${alternate.prefix}${entry.path === '/' ? '' : entry.path}` || '/'
+      return `<xhtml:link rel="alternate" hreflang="${alternate.code}" href="${escapeXml(siteUrl + alternatePath)}"/>`
+    }).join('') + `<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(siteUrl + entry.path)}"/>`
+    return `  <url><loc>${escapeXml(siteUrl + localizedPath)}</loc>${entry.lastmod ? `<lastmod>${entry.lastmod}</lastmod>` : ''}${alternates}</url>`
+  }))
 
   setHeader(event, 'Content-Type', 'application/xml; charset=utf-8')
   setHeader(event, 'Cache-Control', 'public, max-age=300, s-maxage=300')
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join('\n')}\n</urlset>\n`
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${entries.join('\n')}\n</urlset>\n`
 })

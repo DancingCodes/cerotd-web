@@ -3,7 +3,7 @@
     <section
       class="bg-[radial-gradient(circle_at_80%_10%,rgba(139,154,171,.14),transparent_26%),linear-gradient(180deg,#070b12_0%,#121821_100%)] py-16 text-white md:py-18">
       <UContainer class="max-w-295 px-6">
-        <NuxtLink to="/news" class="mb-4.5 inline-block text-[14px] font-semibold text-[#c8ced6] no-underline">
+        <NuxtLink :to="localePath('/news')" class="mb-4.5 inline-block text-[14px] font-semibold text-[#c8ced6] no-underline">
           {{ $t('news.backToList') }}</NuxtLink>
         <div class="mb-3.5 flex gap-3.5 text-[13px] font-semibold tracking-[.04em] text-[#b7c0cb] uppercase">
           <span>{{ t(article.category.name) }}</span>
@@ -34,6 +34,7 @@
 </template>
 
 <script setup lang="ts">
+const localePath = useLocalePath()
 type Localized = { en: string; zh: string; ru: string; es: string }
 
 type NewsItem = {
@@ -101,7 +102,7 @@ const articleJsonLd = computed(() => {
     image: article.value.coverUrl ? [absoluteAssetUrl(article.value.coverUrl)] : undefined,
     datePublished: article.value.publishedAt,
     dateModified: article.value.updatedAt || article.value.publishedAt,
-    mainEntityOfPage: `${siteUrl}/news/${article.value.slug}`,
+    mainEntityOfPage: `${siteUrl}${localePath(`/news/${article.value.slug}`)}`,
     author: {
       '@type': 'Organization',
       name: 'Cerotd'
@@ -133,13 +134,13 @@ const newsBreadcrumbJsonLd = computed(() => {
         '@type': 'ListItem',
         position: 2,
         name: i18nT('common.news'),
-        item: `${siteUrl}/news`
+        item: `${siteUrl}${localePath('/news')}`
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: t(article.value.title),
-        item: `${siteUrl}/news/${article.value.slug}`
+        item: `${siteUrl}${localePath(`/news/${article.value.slug}`)}`
       }
     ]
   }

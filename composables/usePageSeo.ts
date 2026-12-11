@@ -28,7 +28,20 @@ export function usePageSeo(options: {
   const image = resolveValue(options.image)
   const imageAlt = resolveValue(options.imageAlt)
   const path = options.path || route.path
-  const canonical = computed(() => `${siteUrl}${path === '/' ? '' : path}`)
+  const localePath = useLocalePath()
+  const canonical = computed(() => `${siteUrl}${localePath(path)}`)
+  const alternateLinks = computed(() => {
+    const locales = ['en', 'zh', 'ru', 'es'] as const
+    return [
+      ...locales.map((locale) => ({
+        rel: 'alternate' as const,
+        type: 'text/html',
+        hreflang: locale === 'zh' ? 'zh-CN' : locale === 'ru' ? 'ru-RU' : locale === 'es' ? 'es-ES' : 'en',
+        href: `${siteUrl}${localePath(path, locale)}`
+      })),
+      { rel: 'alternate' as const, type: 'text/html', hreflang: 'x-default', href: `${siteUrl}${localePath(path, 'en')}` }
+    ]
+  })
   const absoluteImage = computed(() => {
     const value = image.value
     if (!value) return `${siteUrl}/images/logo.webp`
@@ -59,7 +72,8 @@ export function usePageSeo(options: {
       {
         rel: 'canonical',
         href: () => canonical.value
-      }
+      },
+      ...alternateLinks.value
     ]
   })
 }

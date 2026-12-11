@@ -28,7 +28,7 @@ export default defineNuxtConfig({
       { code: 'ru', language: 'ru-RU', name: 'Русский', file: 'ru.json' },
       { code: 'es', language: 'es-ES', name: 'Español', file: 'es.json' }
     ],
-    defaultLocale: 'en', langDir: 'locales', strategy: 'no_prefix',
+    defaultLocale: 'en', langDir: 'locales', strategy: 'prefix_except_default',
     detectBrowserLanguage: false, vueI18n: 'i18n.config.ts'
   }
 })

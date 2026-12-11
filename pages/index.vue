@@ -17,10 +17,10 @@
       <p class="mb-7 max-w-[44ch] text-[18px] leading-[1.7] font-normal text-white/78 max-md:text-[16px]">{{
         $t('home.hero.subtitle') }}</p>
       <div class="mb-7 flex flex-wrap gap-3">
-        <NuxtLink to="/products"
+        <NuxtLink :to="localePath('/products')"
           class="flex min-h-12 items-center justify-center rounded-full bg-white px-5.5 text-[14px] font-semibold tracking-[.01em] text-[#070b12] no-underline transition hover:bg-[#e8eef3]">
           {{ $t('home.hero.ctaPrimary') }}</NuxtLink>
-        <NuxtLink to="/contact"
+        <NuxtLink :to="localePath('/contact')"
           class="flex min-h-12 items-center justify-center rounded-full border border-white/[.28] bg-transparent px-5.5 text-[14px] font-semibold tracking-[.01em] text-white no-underline transition hover:border-white/[.55] hover:bg-white/4">
           {{ $t('home.hero.ctaSecondary') }}</NuxtLink>
       </div>
@@ -48,7 +48,7 @@
             <li v-for="n in 3" :key="n" class="border-t border-[#e6e8ec] pt-3.5 text-base leading-[1.7] text-[#3d4654]">
               {{ $t(`home.lab.point${n}`) }}</li>
           </ul>
-          <NuxtLink to="/about" class="text-sm font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
+          <NuxtLink :to="localePath('/about')" class="text-sm font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
             $t('home.lab.link') }}</NuxtLink>
         </div>
         <div class="relative aspect-video overflow-hidden rounded-lg bg-[#070b12]">
@@ -101,7 +101,7 @@
         </button>
       </div>
       <div class="mt-7">
-        <NuxtLink to="/about" class="text-sm font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
+        <NuxtLink :to="localePath('/about')" class="text-sm font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
           $t("home.facility.cta") }}</NuxtLink>
       </div>
     </UContainer>
@@ -126,7 +126,7 @@
         </article>
       </div>
       <div class="mt-2 pt-2">
-        <NuxtLink to="/contact" class="text-sm font-semibold tracking-[.02em] text-white/90 no-underline">
+        <NuxtLink :to="localePath('/contact')" class="text-sm font-semibold tracking-[.02em] text-white/90 no-underline">
           {{ $t('home.exportServices.cta') }}
         </NuxtLink>
       </div>
@@ -141,13 +141,13 @@
         <p class="text-4.25 leading-[1.7] text-[#66707c]">{{ $t('home.lines.subtitle') }}</p>
       </div>
       <div class="grid grid-cols-1 gap-3.5 md:grid-cols-2 min-[1100px]:grid-cols-3">
-        <NuxtLink v-for="item in productLines" :key="item.slug" :to="`/products?category=${item.slug}`"
+        <NuxtLink v-for="item in productLines" :key="item.slug" :to="localePath(`/products?category=${item.slug}`)"
           class="block cursor-pointer rounded-xl border border-[#e8edf2] bg-[#f3f4f6] px-5 py-5.5 text-inherit no-underline transition hover:-translate-y-0.75 hover:border-[#cfd8e3]">
           <h3 class="mb-2.5 text-lg font-bold text-[#0f4c56]">{{ item.name }}</h3>
         </NuxtLink>
       </div>
       <div class="mt-7">
-        <NuxtLink to="/products" class="text-[14px] font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
+        <NuxtLink :to="localePath('/products')" class="text-[14px] font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
           $t('common.viewProducts') }}</NuxtLink>
       </div>
     </UContainer>
@@ -204,7 +204,7 @@
         </article>
       </div>
       <div class="mt-7">
-        <NuxtLink to="/advantages" class="text-sm font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
+        <NuxtLink :to="localePath('/advantages')" class="text-sm font-semibold tracking-[.02em] text-[#29636b] no-underline">{{
           $t('home.advantages.link') }}</NuxtLink>
       </div>
     </UContainer>
@@ -236,7 +236,7 @@
           <h2 class="mb-2.5 text-8 font-semibold">{{ $t('home.cta.title') }}</h2>
           <p class="max-w-140 text-base leading-[1.7] text-white/62">{{ $t('home.cta.subtitle') }}</p>
         </div>
-        <NuxtLink to="/contact"
+        <NuxtLink :to="localePath('/contact')"
           class="flex min-h-12 items-center justify-center rounded-full bg-white px-5.5 text-sm font-semibold tracking-[.01em] text-neutral-950 no-underline transition hover:bg-[#e8eef3]">
           {{ $t('home.cta.button') }}</NuxtLink>
       </div>
@@ -247,6 +247,7 @@
 
 
 <script setup lang="ts">
+const localePath = useLocalePath()
 import { productCategories } from '~/shared/product-categories'
 
 const { t, locale } = useI18n()
@@ -309,14 +310,14 @@ useHead({
             '@type': 'Organization',
             '@id': `${useSiteUrl()}/#organization`,
             name: 'Cerotd',
-            url: useSiteUrl(),
+            url: `${useSiteUrl()}${localePath('/')}`,
             logo: `${useSiteUrl()}/images/logo.webp`
           },
           {
             '@type': 'WebSite',
             '@id': `${useSiteUrl()}/#website`,
             name: 'Cerotd',
-            url: useSiteUrl(),
+            url: `${useSiteUrl()}${localePath('/')}`,
             publisher: { '@id': `${useSiteUrl()}/#organization` }
           }
         ]

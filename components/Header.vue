@@ -1,17 +1,17 @@
 <template>
   <header class="sticky top-0 z-50 border-b border-[#d9dde3]/95 bg-white">
       <div class="mx-auto flex min-h-18.5 w-full max-w-295 items-center justify-between px-6">
-        <NuxtLink to="/" class="flex items-center no-underline">
+        <NuxtLink :to="localePath('/')" class="flex items-center no-underline">
           <img src="/images/logo.webp" alt="Cerotd" class="h-9 w-auto" />
         </NuxtLink>
 
         <div class="hidden items-center gap-6.5 lg:flex">
-          <NuxtLink v-for="item in navItems" :key="item.to" :to="item.to"
+          <NuxtLink v-for="item in navItems" :key="item.to" :to="localePath(item.to)"
             class="relative text-[15px] font-medium tracking-[.01em] text-[#5b6572] no-underline transition-colors hover:text-[#10141a] [&.router-link-active]:font-[650] [&.router-link-active]:text-[#0f4c56] [&.router-link-active]:after:absolute [&.router-link-active]:after:-bottom-2 [&.router-link-active]:after:left-0 [&.router-link-active]:after:right-0 [&.router-link-active]:after:h-0.5 [&.router-link-active]:after:rounded-full [&.router-link-active]:after:bg-[#0f4c56]">
             {{ $t(item.label) }}
           </NuxtLink>
 
-          <NuxtLink to="/contact"
+          <NuxtLink :to="localePath('/contact')"
             class="flex min-h-10 items-center justify-center rounded-full bg-linear-to-br from-[#0f9aa8] to-[#3dd6e0] px-4.5 text-[14px] font-[650] text-white no-underline transition-opacity hover:opacity-90 [&.router-link-active]:ring-2 [&.router-link-active]:ring-[#0f4c56]/20">
             {{ $t('common.contact') }}
           </NuxtLink>
@@ -31,12 +31,12 @@
       </div>
 
       <div v-if="mobileMenuOpen" id="mobile-navigation" class="mx-auto flex w-full max-w-295 flex-col gap-1 px-6 pb-4.5 lg:hidden">
-        <NuxtLink v-for="item in navItems" :key="`mobile-${item.to}`" :to="item.to"
+        <NuxtLink v-for="item in navItems" :key="`mobile-${item.to}`" :to="localePath(item.to)"
           class="border-b border-[#e6e8ec] py-3 text-[16px] font-medium text-[#7a8490] no-underline"
           :class="{ 'font-bold text-[#0f4c56]': isNavActive(item.to) }" @click="mobileMenuOpen = false">
           {{ $t(item.label) }}
         </NuxtLink>
-        <NuxtLink to="/contact"
+        <NuxtLink :to="localePath('/contact')"
           class="mt-3 flex min-h-11 items-center justify-center rounded-xl bg-linear-to-br from-[#0f9aa8] to-[#3dd6e0] text-center text-[16px] font-[650] text-white no-underline"
           @click="mobileMenuOpen = false">
           {{ $t('common.contact') }}
@@ -47,13 +47,22 @@
 </template>
 
 <script setup lang="ts">
+const localePath = useLocalePath()
 type NavItem = {
   to: string
   label: string
 }
 
 const { locale, locales, setLocale } = useI18n()
-const selectedLocale = computed({ get: () => locale.value, set: (value) => { void setLocale(value) } })
+const switchLocalePath = useSwitchLocalePath()
+const router = useRouter()
+const selectedLocale = computed({
+  get: () => locale.value,
+  set: (value) => {
+    const nextPath = switchLocalePath(value)
+    void setLocale(value).then(() => router.replace(nextPath))
+  }
+})
 const localeOptions = computed(() => locales.value.map(item => ({ label: item.name, value: item.code })))
 const mobileMenuOpen = ref(false)
 
@@ -69,8 +78,9 @@ const navItems: NavItem[] = [
 const route = useRoute()
 
 function isNavActive(to: string) {
-  if (to === '/') return route.path === '/'
-  return route.path === to || route.path.startsWith(`${to}/`)
+  if (to === '/') return route.path === localePath('/')
+  const localized = localePath(to)
+  return route.path === localized || route.path.startsWith(`${localized}/`)
 }
 
 </script>

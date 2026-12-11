@@ -3,7 +3,7 @@
     <section
       class="bg-[radial-gradient(circle_at_20%_20%,rgba(95,208,220,.16),transparent_28%),linear-gradient(180deg,#070b12_0%,#121821_100%)] py-18 text-white md:py-22">
       <UContainer class="max-w-295 px-6">
-        <NuxtLink to="/products" class="mb-6 inline-block text-[14px] font-semibold text-[#5fd0dc] no-underline">{{
+        <NuxtLink :to="localePath('/products')" class="mb-6 inline-block text-[14px] font-semibold text-[#5fd0dc] no-underline">{{
           $t('products.backToList') }}</NuxtLink>
         <h1 class="mb-4.5 text-[48px] leading-[1.1] tracking-normal">{{ t(product.name) }}</h1>
         <p class="max-w-[40ch] text-[18px] leading-[1.7] text-[#c8ced6]">{{ t(product.summary) }}</p>
@@ -47,7 +47,7 @@
                 {{ spec }}
               </li>
             </ul>
-            <NuxtLink to="/contact"
+            <NuxtLink :to="localePath('/contact')"
               class="inline-flex min-h-12 items-center justify-center rounded-full bg-linear-to-br from-[#0f9aa8] to-[#3dd6e0] px-6 text-[14px] font-semibold text-white no-underline">
               {{ $t('products.detailCta') }}</NuxtLink>
           </div>
@@ -59,7 +59,7 @@
       <UContainer class="max-w-295 px-6">
         <h2 class="mb-6 text-[28px] tracking-normal text-[#111827]">{{ $t('products.relatedTitle') }}</h2>
         <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
-          <NuxtLink v-for="item in relatedProducts" :key="item.slug" :to="`/products/${item.slug}`"
+          <NuxtLink v-for="item in relatedProducts" :key="item.slug" :to="localePath(`/products/${item.slug}`)"
             class="rounded-xl border border-[#e8edf2] bg-white p-5.5 no-underline">
             <h3 class="mb-2 text-[18px] font-semibold tracking-normal text-[#111827]">{{ t(item.name) }}</h3>
             <p class="text-[14px] leading-[1.6] text-[#4b5563]">{{ t(item.summary) }}</p>
@@ -68,7 +68,7 @@
       </UContainer>
     </section>
 
-    <NuxtLink to="/contact"
+    <NuxtLink :to="localePath('/contact')"
       class="fixed inset-x-0 bottom-0 z-40 flex min-h-14.5 items-center justify-center border-t border-slate-900/10 bg-white/95 px-5 pt-2.5 pb-[calc(10px+env(safe-area-inset-bottom))] text-3.75 font-bold text-[#0f4c56] no-underline backdrop-blur md:hidden">
       {{ $t('products.detailCta') }}</NuxtLink>
 
@@ -78,6 +78,7 @@
 
 
 <script setup lang="ts">
+const localePath = useLocalePath()
 type Localized = { en: string; zh: string; ru: string; es: string }
 
 type ProductItem = {
@@ -133,7 +134,7 @@ const productJsonLd = computed(() => {
     category: product.value.category ? t(product.value.category.name) : undefined,
     offers: {
       '@type': 'Offer',
-      url: `${siteUrl}/products/${product.value.slug}`,
+      url: `${siteUrl}${localePath(`/products/${product.value.slug}`)}`,
       availability: 'https://schema.org/InStock',
       priceCurrency: 'USD',
       itemCondition: 'https://schema.org/NewCondition'
@@ -157,13 +158,13 @@ const productBreadcrumbJsonLd = computed(() => {
         '@type': 'ListItem',
         position: 2,
         name: i18nT('common.products'),
-        item: `${siteUrl}/products`
+        item: `${siteUrl}${localePath('/products')}`
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: t(product.value.name),
-        item: `${siteUrl}/products/${product.value.slug}`
+        item: `${siteUrl}${localePath(`/products/${product.value.slug}`)}`
       }
     ]
   }

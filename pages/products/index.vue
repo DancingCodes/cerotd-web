@@ -34,7 +34,7 @@
       <p v-else-if="!productList.length" class="text-[15px] text-[#6b7280]">{{ $t('products.empty') }}</p>
       <template v-else>
         <div class="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
-          <NuxtLink v-for="item in productList" :key="item.slug" :to="`/products/${item.slug}`"
+          <NuxtLink v-for="item in productList" :key="item.slug" :to="localePath(`/products/${item.slug}`)"
             class="overflow-hidden rounded-xl border border-[#e8edf2] bg-white no-underline transition-colors hover:border-[#cfd8e3]">
             <div class="aspect-4/3 overflow-hidden bg-[#f3f5f7]">
               <img class="block size-full bg-[#f3f5f7] object-contain"
@@ -64,6 +64,7 @@
 
 
 <script setup lang="ts">
+const localePath = useLocalePath()
 import { productCategories } from '~/shared/product-categories'
 
 type Localized = { en: string; zh: string; ru: string; es: string }
@@ -92,7 +93,7 @@ const selectedCategory = computed(() => String(route.query.category || '').trim(
 
 function setCategory(slug: string) {
   router.replace({
-    path: '/products',
+    path: localePath('/products'),
     query: slug ? { category: slug } : {}
   })
 }

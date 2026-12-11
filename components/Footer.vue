@@ -30,7 +30,7 @@
               {{ $t(`footer.trustItems.item${n}`) }}
             </li>
             <li class="text-[14px] text-white/[.58]">
-              <NuxtLink to="/about#certificates" class="text-white/[.58] transition-colors hover:text-white">
+              <NuxtLink :to="localePath('/about#certificates')" class="text-white/[.58] transition-colors hover:text-white">
                 {{ $t('footer.trustLink') }}</NuxtLink>
             </li>
           </ul>
@@ -41,27 +41,27 @@
           </h2>
           <ul class="flex flex-col gap-2.5">
             <li class="text-sm text-white/60">
-              <NuxtLink to="/about" class="text-white/60 transition-colors hover:text-white">
+              <NuxtLink :to="localePath('/about')" class="text-white/60 transition-colors hover:text-white">
                 {{ $t('footer.aboutUs') }}
               </NuxtLink>
             </li>
             <li class="text-sm text-white/60">
-              <NuxtLink to="/services" class="text-white/60 transition-colors hover:text-white">
+              <NuxtLink :to="localePath('/services')" class="text-white/60 transition-colors hover:text-white">
                 {{ $t('footer.ourServices') }}
               </NuxtLink>
             </li>
             <li class="text-sm text-white/60">
-              <NuxtLink to="/advantages" class="text-white/60 transition-colors hover:text-white">
+              <NuxtLink :to="localePath('/advantages')" class="text-white/60 transition-colors hover:text-white">
                 {{ $t('footer.ourAdvantages') }}
               </NuxtLink>
             </li>
             <li class="text-sm text-white/60">
-              <NuxtLink to="/news" class="text-white/60 transition-colors hover:text-white">
+              <NuxtLink :to="localePath('/news')" class="text-white/60 transition-colors hover:text-white">
                 {{ $t('common.news') }}
               </NuxtLink>
             </li>
             <li class="text-sm text-white/60">
-              <NuxtLink to="/contact" class="text-white/60 transition-colors hover:text-white">
+              <NuxtLink :to="localePath('/contact')" class="text-white/60 transition-colors hover:text-white">
                 {{ $t('common.contact') }}
               </NuxtLink>
             </li>
@@ -98,5 +98,6 @@
 </template>
 
 <script setup lang="ts">
+const localePath = useLocalePath()
 const year = new Date().getFullYear()
 </script>
